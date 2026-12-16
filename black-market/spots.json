@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "spots": [
+    {
+      "hint": "Next to falls that softly trickle...",
+      "x": -34,
+      "y": -23,
+      "z": 358
+    },
+    {
+      "hint": "I see you going to work every single time.",
+      "x": 80,
+      "y": 14,
+      "z": 225
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": -71,
+      "y": 5,
+      "z": -20
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": -127,
+      "y": 7,
+      "z": 22
+    }
+  ]
+}
