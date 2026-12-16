@@ -53,6 +53,49 @@
       "x": 223,
       "y": 74,
       "z": -93
+    },
+    {
+      "hint": "Beneath the cusp of gray the old mountain.",
+      "x": 94,
+      "y": 50,
+      "z": -70
+    },
+    {
+      "hint": "'Neath the giant oaken trees, overlooking silent seas.",
+      "x": 709,
+      "y": -31,
+      "z": -175
+    },
+    {
+      "hint": "Between the leafy twins, I wait for your arrival.",
+      "x": 131,
+      "y": -10,
+      "z": -518
+    },
+    {
+      "hint": "'Round the campfire we'll gather, hiding in plain sight.",
+      "x": 704,
+      "y": -8,
+      "z": -201
+    },
+    {
+      "hint": "Overlooking the place you rest.",
+      "x": -134,
+      "y": 24,
+      "z": 148
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": -224,
+      "y": -1,
+      "z": 260
+    },
+    {
+      "hint": "I am standing where the light don't shine.",
+      "x": 311,
+      "y": -38,
+      "z": 39
     }
   ]
 }
