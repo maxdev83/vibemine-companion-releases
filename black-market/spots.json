@@ -96,6 +96,44 @@
       "x": 311,
       "y": -38,
       "z": 39
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": -224,
+      "y": -2,
+      "z": 280
+    },
+    {
+      "hint": "Hermit of the forest, banished to the end of the world.",
+      "x": 743,
+      "y": -35,
+      "z": 441
+    },
+    {
+      "hint": "A diving board would be good here...",
+      "x": 676,
+      "y": -37,
+      "z": 167
+    },
+    {
+      "hint": "In the mighty forest, an earthquake would finally let me see the light of day.",
+      "x": 93,
+      "y": -39,
+      "z": -596
+    },
+    {
+      "hint": "Under twisted vines I hide, seashore's all I see.",
+      "x": 466,
+      "y": -36,
+      "z": -94
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": 187,
+      "y": -31,
+      "z": -280
     }
   ]
 }
