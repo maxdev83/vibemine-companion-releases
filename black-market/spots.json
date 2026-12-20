@@ -134,6 +134,39 @@
       "x": 187,
       "y": -31,
       "z": -280
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": -23,
+      "y": 16,
+      "z": -87
+    },
+    {
+      "hint": "The nest of poor old farmers' rest.",
+      "x": -286,
+      "y": -5,
+      "z": 17
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": 86,
+      "y": -39,
+      "z": 546
+    },
+    {
+      "hint": "Oh lakes of the mountain, how I wish to see thee.",
+      "x": -43,
+      "y": 50,
+      "z": -55
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": -54,
+      "y": 18,
+      "z": -63
     }
   ]
 }
