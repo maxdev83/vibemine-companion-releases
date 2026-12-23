@@ -167,6 +167,52 @@
       "x": -54,
       "y": 18,
       "z": -63
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": 287,
+      "y": -37,
+      "z": -232
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": 55,
+      "y": -28,
+      "z": -249
+    },
+    {
+      "hint": "The traders came in on boats back in the day...",
+      "x": 405,
+      "y": -36,
+      "z": 93
+    },
+    {
+      "hint": "I occupy the miner foreman's spot.",
+      "x": 235,
+      "y": -10,
+      "z": -79
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": -48,
+      "y": 2,
+      "z": -73
+    },
+    {
+      "hint": null,
+      "noHint": true,
+      "x": -413,
+      "y": -10,
+      "z": 35
+    },
+    {
+      "hint": "World's end",
+      "x": 347,
+      "y": -27,
+      "z": 513
     }
   ]
 }
